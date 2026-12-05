@@ -22,9 +22,9 @@ A beginner-friendly command-line To-Do List application built using Python with 
 2. Open the project folder in your terminal.
 3. Run:
 
-```bash
+
 python main.py
-```
+
 
 ## Concepts Used
 - Lists and dictionaries
